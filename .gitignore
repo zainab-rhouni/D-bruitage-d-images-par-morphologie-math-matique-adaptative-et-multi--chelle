@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+essai.csv
+rapport/
+presentation/
+.venv/
+.vscode/resultats/*/comparaisons/
