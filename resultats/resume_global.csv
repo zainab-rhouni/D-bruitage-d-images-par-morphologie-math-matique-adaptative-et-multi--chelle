@@ -1,7 +1,7 @@
 contexte,bruit,niveau,methode,psnr,ssim,temps
 medical,gauss,10.0,gaussien,30.4953,0.763,0.0015
 medical,gauss,10.0,median,31.3852,0.826,0.0147
-medical,gauss,10.0,treece,33.8201,0.8044,2.6777
+medical,gauss,10.0,treece,33.8206,0.8044,2.6777
 medical,gauss,25.0,gaussien,27.2554,0.5721,0.0022
 medical,gauss,25.0,median,27.051,0.5782,0.0138
 medical,gauss,25.0,treece,28.1468,0.6203,2.7142
@@ -10,10 +10,10 @@ medical,gauss,50.0,median,22.379,0.3492,0.0145
 medical,gauss,50.0,treece,23.5573,0.4797,2.7465
 medical,sp,0.05,gaussien,25.6991,0.5574,0.0023
 medical,sp,0.05,median,33.3273,0.945,0.0119
-medical,sp,0.05,treece,17.231,0.3699,2.7391
+medical,sp,0.05,treece,17.2303,0.3699,2.7391
 medical,sp,0.1,gaussien,22.6964,0.4135,0.0018
 medical,sp,0.1,median,32.2061,0.9379,0.0127
-medical,sp,0.1,treece,14.5816,0.2126,2.7642
+medical,sp,0.1,treece,14.5803,0.2126,2.7642
 medical,sp,0.2,gaussien,19.0667,0.2913,0.0023
 medical,sp,0.2,median,28.2208,0.8966,0.0135
 medical,sp,0.2,treece,20.4167,0.4468,2.6815
@@ -37,7 +37,7 @@ satellite,sp,0.2,median,26.0718,0.8127,0.022
 satellite,sp,0.2,treece,20.5519,0.4643,3.7372
 set12,gauss,10.0,gaussien,28.1251,0.8472,0.0051
 set12,gauss,10.0,median,29.0478,0.8183,0.032
-set12,gauss,10.0,treece,32.2806,0.9029,7.5846
+set12,gauss,10.0,treece,32.9618,0.9042,7.5846
 set12,gauss,25.0,gaussien,26.4479,0.7176,0.0054
 set12,gauss,25.0,median,25.443,0.6117,0.0306
 set12,gauss,25.0,treece,28.3974,0.8065,7.573

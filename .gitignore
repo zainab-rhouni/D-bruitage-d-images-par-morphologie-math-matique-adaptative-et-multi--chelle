@@ -4,4 +4,5 @@ essai.csv
 rapport/
 presentation/
 .venv/
-.vscode/resultats/*/comparaisons/
+.vscode/
+resultats/*/comparaisons/

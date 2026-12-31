@@ -66,7 +66,8 @@ def bitonic_x(img, t, niveau, f_fixe=False, l=L, c=C_CENTILE):
     C = centile(np.stack([dec(haut, *o) for o in offs]), Mi, c)       # fermeture robuste
     eO, eC = np.abs(lisser(x - O, W, offs)), np.abs(lisser(C - x, W, offs))
     wO, wC = eO**3, eC**3
-    b = np.where(wO + wC > 0, (wO*(C - eC) + wC*(O + eO)) / (wO + wC + 1e-12), (O + C)/2)
+    somme = wO + wC                      # zone uniforme : somme quasi nulle
+    b = np.where(somme > 1e-12, (wO*(C - eC) + wC*(O + eO)) / np.maximum(somme, 1e-12), (O + C)/2)
     return b[p:-p, p:-p]
 
 # ---------- multi-échelle (figure 1) ----------
